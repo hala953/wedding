@@ -1,0 +1,8 @@
+body{margin:0;font-family:Cairo,sans-serif;background:linear-gradient(#fff,#f6ead0);overflow:hidden;color:#5a4200}
+#cover,#card{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.hide{display:none}
+h1{font-size:3rem;color:#b58a1f}
+button,a{background:#b58a1f;color:#fff;border:none;border-radius:40px;padding:15px 28px;margin:10px;text-decoration:none}
+#count{font-size:2rem;font-weight:bold;margin:20px}
+.petal{position:absolute;top:-20px;font-size:20px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.8}}
